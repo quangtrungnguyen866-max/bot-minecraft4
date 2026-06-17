@@ -1,0 +1,15 @@
+{
+  "name": "bot-afk-minecraft",
+  "version": "1.0.0",
+  "description": "Bot AFK cho server Minecraft",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
